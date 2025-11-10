@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Recipe Snap",
+  "description": "An application that generates a recipe from an uploaded image of a food dish using the Gemini API. Simply upload a photo, and let the AI identify the dish and provide you with a detailed recipe, including ingredients and step-by-step instructions.",
+  "requestFramePermissions": []
+}
